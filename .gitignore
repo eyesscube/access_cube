@@ -1,0 +1,17 @@
+research/
+.buildtools/
+.deps/
+.venv/
+__pycache__/
+build/
+dist/
+*.log
+smoke-result.txt
+*.bank
+*.preset
+releases/
+.ruff_cache/
+Jalankan_Access_Cube.bat
+.env
+.env.*
+*.tmp
